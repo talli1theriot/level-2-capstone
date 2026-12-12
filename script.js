@@ -229,8 +229,38 @@ function showProducts(list) {
         productGrid.appendChild(card);
     });
     
-    
-
 }
 
 showProducts(products);
+
+//Challenge H
+const hoursQuick = document.getElementById("hours-quick");
+const spriteQuick = document.getElementById("sprite-quick");
+const byoQuick = document.getElementById("byo-quick");
+const alcoholQuick = document.getElementById("alcohol-quick");
+
+hoursQuick.addEventListener("click", function(){
+    questionBox.value = "What are your hours?";
+    askUs();
+});
+
+spriteQuick.addEventListener("click", function(){
+    questionBox.value = "Sprite based drinks?";
+    askUs;
+});
+
+byoQuick.addEventListener("click", function(){
+    questionBox.value = "How to make a custom drink?";
+    askUs();
+});
+
+alcoholQuick.addEventListener("click", function(){
+    questionBox.value = "What drinks have alcohol?";
+    askUs();
+});
+
+questionBox.addEventListener("keydown", function (event) {
+    if (event.key === "Enter") {
+        askUs();
+    }
+})
