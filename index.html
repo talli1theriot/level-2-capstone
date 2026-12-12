@@ -1,15 +1,15 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en" class="scroll-smooth scroll-pt-30 lg:scroll-pt-20">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <title>Dreamy Drinks</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.1.11"></script>
 
     <!--Colors-->
     <style type="text/tailwindcss">
-        @theme {
+      @theme {
         --color-slate: var(--color-slate-950);
         --color-green: var(--color-green-950);
         --color-green2: var(--color-green-300);
@@ -17,449 +17,677 @@
         --color-green4: var(--color-green-700);
         --color-red: var(--color-red-800);
         --color-stone: var(--color-stone-100);
-        }
+      }
     </style>
-</head>
+  </head>
 
-<!--HREF Links-->
-<body class="bg-slate-900 text-stone font-serif">
-    <header class="sticky top-0 z-50 bg-green text-stone px-3 py-4 rounded-b-2xl">
-        <nav class="flex flex-wrap justify-between items-center gap-3">
-            <a href="#"  class="text-5xl lg:text-6xl text-stone px-7 w-full text-center lg:w-auto lg:text-left italic font-serif tracking-wide">Dreamy Drinks</a>
-            <ul class="flex flex-wrap items-center justify-center gap-4 px-7 py-4 text-sm text-md md:text-lg w-full text-center lg:w-auto lg:text-right">
-                <li><a href="#home" 
-                    class="text-green2 hover:text-green3">Home</a></li>
-                <li class="text-stone">&#124;</li>
-                <li><a href="#products" 
-                    class="text-green2 hover:text-green3">Drinks</a></li>
-                <li class="text-stone">&#124;</li>
-                <li><a href="#flavors" 
-                    class="text-green2 hover:text-green3">Flavors</a></li>
-                <li class="text-stone">&#124;</li>
-                <li><a href="#adult" 
-                    class="text-green2 hover:text-green3">21+</a></li>
-                <li class="text-stone">&#124;</li>
-                <li><a href="#games" 
-                    class="text-green2 hover:text-green3">Amenities</a></li>
-                <li class="text-stone">&#124;</li>
-                <li><a href="#hoursLocation" 
-                    class="text-green2 hover:text-green3">Hours & Location</a></li>
-                <li class="text-stone">&#124;</li>
-                <li><a href="#chat" 
-                    class="px-4 py-1 rounded-md bg-red text-stone hover:bg-red-900">Ask Us</a></li>
-            </ul>
-        </nav>
+  <!--HREF Links-->
+  <body class="bg-slate-900 text-stone font-serif">
+    <header
+      class="sticky top-0 z-50 bg-green text-stone px-3 py-4 rounded-b-2xl"
+    >
+      <nav class="flex flex-wrap justify-between items-center gap-3">
+        <a
+          href="#"
+          class="text-5xl lg:text-6xl text-stone px-7 w-full text-center lg:w-auto lg:text-left italic font-serif tracking-wide"
+          >Dreamy Drinks</a
+        >
+        <ul
+          class="flex flex-wrap items-center justify-center gap-4 px-7 py-4 text-sm text-md md:text-lg w-full text-center lg:w-auto lg:text-right"
+        >
+          <li>
+            <a href="#home" class="text-green2 hover:text-green3">Home</a>
+          </li>
+          <li class="text-stone">&#124;</li>
+          <li>
+            <a href="#products" class="text-green2 hover:text-green3">Drinks</a>
+          </li>
+          <li class="text-stone">&#124;</li>
+          <li>
+            <a href="#flavors" class="text-green2 hover:text-green3">Flavors</a>
+          </li>
+          <li class="text-stone">&#124;</li>
+          <li>
+            <a href="#adult" class="text-green2 hover:text-green3">21+</a>
+          </li>
+          <li class="text-stone">&#124;</li>
+          <li>
+            <a href="#games" class="text-green2 hover:text-green3">Amenities</a>
+          </li>
+          <li class="text-stone">&#124;</li>
+          <li>
+            <a href="#hoursLocation" class="text-green2 hover:text-green3"
+              >Hours & Location</a
+            >
+          </li>
+          <li class="text-stone">&#124;</li>
+          <li>
+            <a
+              href="#chat"
+              class="px-4 py-1 rounded-md bg-red text-stone hover:bg-red-900"
+              >Ask Us</a
+            >
+          </li>
+        </ul>
+      </nav>
     </header>
 
     <main>
-        <!--Hero Section-->
-        <section id="home" class="bg-[url('Photos/PoolTable.png')] bg-cover bg-center bg-no-repeat text-stone py-32 px-4">
-            <div class="bg-black/60 text-center p-3 rounded-4xl max-w-3xl mx-5 md:mx-auto">
-            <div class="text-center">
-                <p class="text-stone text-lg md:text-xl uppercase mb-4">
-                    Come on in and take a sip!</p>
-                <h1 class="text-green2 text-4xl md:text-5xl mb-3 font-serif uppercase tracking-widest">
-                    Sip. Shoot. Socialize.</h1>
-                <p class="text-stone text-lg max-w-xl mx-auto mb-8">
-                    Sip on handcrafted drinks,
-                    <br>shoot a game of pool, and unwind with friends.
-                    <br>Good drinks, great company, and a little friendly competition.</p>
-                <a href="#products" class="inline-block bg-red/80 text-stone px-6 py-3 rounded-lg hover:bg-red-900">
-                    Explore our Menu</a>
+      <!--Hero Section-->
+      <section
+        id="home"
+        class="bg-[url('Photos/PoolTable.png')] bg-cover bg-center bg-no-repeat text-stone py-32 px-4"
+      >
+        <div
+          class="bg-black/60 text-center p-3 rounded-4xl max-w-3xl mx-5 md:mx-auto"
+        >
+          <div class="text-center">
+            <p class="text-stone text-lg md:text-xl uppercase mb-4">
+              Come on in and take a sip!
+            </p>
+            <h1
+              class="text-green2 text-4xl md:text-5xl mb-3 font-serif uppercase tracking-widest"
+            >
+              Sip. Shoot. Socialize.
+            </h1>
+            <p class="text-stone text-lg max-w-xl mx-auto mb-8">
+              Sip on handcrafted drinks,
+              <br />shoot a game of pool, and unwind with friends. <br />Good
+              drinks, great company, and a little friendly competition.
+            </p>
+            <a
+              href="#products"
+              class="inline-block bg-red/80 text-stone px-6 py-3 rounded-lg hover:bg-red-900"
+            >
+              Explore our Menu</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!--Drinks Section-->
+      <section id="products" class="mx-auto py-10 bg-slate">
+        <h2
+          class="text-green2 text-3xl lg:text-4xl font-bold mt-5 mb-2 px-5 text-center"
+        >
+          Handcrafted Drinks
+        </h2>
+        <p class="text-stone mb-3 px-7 text-center">Uniquely Crafted</p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 px-5">
+          <!--Card 1-->
+          <article
+            class="bg-stone-300 text-slate rounded-xl shadow-md border-green4 border-3 p-1 text-center flex flex-col"
+          >
+            <img
+              src="Photos/MidnightDream.jpg"
+              alt="Midnight Dream Drink"
+              class="w-full h-70 rounded-lg object-cover"
+            />
+
+            <h3 class="font-bold text-lg text-green mt-3">Midnight Dream</h3>
+            <p class="text-sm text-stone-800 mt-2">
+              Dr Pepper, blackberry syrup, vanilla and sweet cream.
+            </p>
+            <p class="text-sm text-stone-700 mt-2">
+              A rich, smooth drink with a dark berry twist.
+            </p>
+            <p class="text-lg font-bold text-red mt-auto pt-3">$5.50</p>
+          </article>
+
+          <!--Card 2-->
+          <article
+            class="bg-stone-300 text-slate rounded-xl shadow-md border-green4 border-3 p-1 text-center flex flex-col"
+          >
+            <img
+              src="Photos/RubyCrush.jpg"
+              alt="Ruby Crush Drink"
+              class="w-full h-70 rounded-lg object-cover"
+            />
+
+            <h3 class="font-bold text-lg text-green mt-3">Ruby Crush</h3>
+            <p class="text-sm text-stone-800 mt-2">
+              Sprite, cherry syrup, raspberry and fresh lime.
+            </p>
+            <p class="text-sm text-stone-700 mt-2">
+              Sweet, bold and slightly tart.
+            </p>
+            <p class="text-lg font-bold text-red mt-auto pt-3">$5.50</p>
+          </article>
+
+          <!--Card 3-->
+          <article
+            class="bg-stone-300 text-slate rounded-xl shadow-md border-green4 border-3 p-1 text-center flex flex-col"
+          >
+            <img
+              src="Photos/BlueVelvet.jpg"
+              alt="Blue Velvet Drink"
+              class="w-full h-70 rounded-lg object-cover"
+            />
+
+            <h3 class="font-bold text-lg text-green mt-3">Blue Velvet</h3>
+            <p class="text-sm text-stone-800 mt-2">
+              Sprite, blue raspberry syrup, coconut and vanilla.
+            </p>
+            <p class="text-sm text-stone-700 mt-2">
+              A refreshing escape with a tropical finish.
+            </p>
+            <p class="text-lg font-bold text-red mt-auto pt-3">$5.50</p>
+          </article>
+
+          <!--Card 4-->
+          <article
+            class="bg-stone-300 text-slate rounded-xl shadow-md border-green4 border-3 p-1 text-center flex flex-col"
+          >
+            <img
+              src="Photos/EmeraldEight.jpg"
+              alt="Emerald Eight Drink"
+              class="w-full h-70 rounded-lg object-cover"
+            />
+
+            <h3 class="font-bold text-lg text-green mt-3">Emerald Eight</h3>
+            <p class="text-sm text-stone-800 mt-2">
+              Mountain Dew, green apple syrup, pineapple and fresh lime.
+            </p>
+            <p class="text-sm text-stone-700 mt-2">
+              A vibrant, tropical drink inspired by the pool lounge.
+            </p>
+            <p class="text-lg font-bold text-red mt-auto pt-3">$5.75</p>
+          </article>
+
+          <!--Card 5-->
+          <article
+            class="bg-stone-300 text-slate rounded-xl shadow-md border-green4 border-3 p-1 text-center flex flex-col"
+          >
+            <img
+              src="Photos/TheGoldenBreak.jpg"
+              alt="The Golden Break Drink"
+              class="w-full h-70 rounded-lg object-cover"
+            />
+
+            <h3 class="font-bold text-lg text-green mt-3">The Golden Break</h3>
+            <p class="text-sm text-stone-800 mt-2">
+              Lemonade, mango, pineapple and coconut syrup.
+            </p>
+            <p class="text-sm text-stone-700 mt-2">
+              A refreshing tropical blend with a sweet citrus finish.
+            </p>
+            <p class="text-lg font-bold text-red mt-auto pt-3">$5.75</p>
+          </article>
+
+          <!--Card 6-->
+          <article
+            class="bg-stone-300 text-slate rounded-xl shadow-md border-green4 border-3 p-1 text-center flex flex-col"
+          >
+            <img
+              src="Photos/GoldenHour.jpg"
+              alt="Golden Hour Drink"
+              class="w-full h-70 rounded-lg object-cover"
+            />
+
+            <h3 class="font-bold text-lg text-green mt-3">Golden Hour</h3>
+            <p class="text-sm text-stone-800 mt-2">
+              Fanta Orange, peach syrup, vanilla and sweet cream.
+            </p>
+            <p class="text-sm text-stone-700 mt-2">
+              A silky, fruity creamsicle-inspired soda.
+            </p>
+            <p class="text-lg font-bold text-red mt-auto pt-3">$6.00</p>
+          </article>
+
+          <!--Card 7-->
+          <article
+            class="bg-stone-300 text-slate rounded-xl shadow-md border-green4 border-3 p-1 text-center flex flex-col"
+          >
+            <img
+              src="Photos/TheVelvetCue.jpg"
+              alt="The Velvet Cue Drink"
+              class="w-full h-70 rounded-lg object-cover"
+            />
+
+            <h3 class="font-bold text-lg text-green mt-3">The Velvet Cue</h3>
+            <p class="text-sm text-stone-800 mt-2">
+              Coca-Cola, cherry syrup, French vanilla and sweet cream.
+            </p>
+            <p class="text-sm text-stone-700 mt-2">
+              A rich, creamy twist on a classic cherry cola.
+            </p>
+            <p class="text-lg font-bold text-red mt-auto pt-3">$6.00</p>
+          </article>
+
+          <!--Card 8-->
+          <article
+            class="bg-stone-300 text-slate rounded-xl shadow-md border-green4 border-3 p-1 text-center flex flex-col"
+          >
+            <img
+              src="Photos/TheEightBall.jpg"
+              alt="The Eight Ball Drink"
+              class="w-full h-70 rounded-lg object-cover"
+            />
+
+            <h3 class="font-bold text-lg text-green mt-3">The Eight Ball</h3>
+            <p class="text-sm text-stone-800 mt-2">
+              Root beer, caramel syrup, vanilla cream and whipped cream.
+            </p>
+            <p class="text-sm text-stone-700 mt-2">
+              A decadent dessert-style soda inspired by billiards.
+            </p>
+            <p class="text-lg font-bold text-red mt-auto pt-3">$6.50</p>
+          </article>
+        </div>
+      </section>
+
+      <!--Flavors-->
+      <section id="flavors" class="mx-auto py-10">
+        <h2
+          class="text-green2 text-3xl lg:text-4xl font-bold mt-2 mb-2 px-5 text-center"
+        >
+          Make it your own.
+        </h2>
+        <p class="text-stone lg:text-lg px-7 mb-6 text-center">
+          Fully customizable, add-ins and extras!
+        </p>
+
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 px-5">
+          <!--SODA BASE-->
+          <article
+            class="col-span-2 lg:col-span-1 bg-stone-400 text-slate rounded-xl shadow-md border-3 border-green4 p-3"
+          >
+            <h3
+              class="flex items-center gap-2 text-xl font-bold text-green mb-4"
+            >
+              <span
+                class="bg-red text-stone rounded-full w-8 h-8 flex items-center justify-center shrink-0"
+                >1</span
+              >
+              Choose your soda base
+            </h3>
+            <ul class="text-center space-y-2 mb-2">
+              <li>Coca-Cola</li>
+              <li>Diet Coke</li>
+              <li>Dr Pepper</li>
+              <li>Sprite</li>
+              <li>Root Beer</li>
+              <li>Fanta Orange</li>
+              <li>Mountain Dew</li>
+              <li>Pepsi</li>
+              <li>Lemonade</li>
+            </ul>
+          </article>
+
+          <!--Flavor Heading-->
+          <h3
+            class="col-span-2 py-2 font-bold text-xl text-green2 text-center lg:hidden"
+          >
+            Flavor add-ins
+          </h3>
+
+          <!--FRUIT FLAVORS-->
+          <article
+            class="col-span-1 bg-stone-400 text-slate rounded-xl shadow-md border-3 border-green4 p-3"
+          >
+            <h3
+              class="flex items-center gap-2 text-xl font-bold text-green mb-4"
+            >
+              <span
+                class="bg-red text-stone rounded-full w-8 h-8 flex items-center justify-center shrink-0"
+                >2</span
+              >
+              Fruit flavors
+            </h3>
+            <ul class="text-center space-y-2 mb-2">
+              <li>Strawberry</li>
+              <li>Cherry</li>
+              <li>Raspberry</li>
+              <li>Blue Raspberry</li>
+              <li>Peach</li>
+              <li>Mango</li>
+              <li>Watermelon</li>
+              <li>Pineapple</li>
+              <li>Blackberry</li>
+              <li>Coconut</li>
+            </ul>
+          </article>
+
+          <!--CLASSIC FLAVORS-->
+          <article
+            class="col-span-1 bg-stone-400 text-slate rounded-xl shadow-md border-3 border-green4 p-3"
+          >
+            <h3
+              class="flex items-center gap-2 text-xl font-bold text-green mb-4"
+            >
+              <span
+                class="bg-red text-stone rounded-full w-8 h-8 flex items-center justify-center shrink-0"
+                >3</span
+              >
+              Classic flavors
+            </h3>
+            <ul class="text-center space-y-2 mb-2">
+              <li>Vanilla</li>
+              <li>French Vanilla</li>
+              <li>Caramel</li>
+              <li>Hazelnut</li>
+              <li>Lime</li>
+              <li>Lemon</li>
+              <li>Green Apple</li>
+              <li>Passion Fruit</li>
+            </ul>
+          </article>
+
+          <!--Extras Heading-->
+          <h3
+            class="col-span-2 py-2 font-bold text-xl text-green2 text-center lg:hidden"
+          >
+            Make it extra special
+          </h3>
+
+          <!--ADD-ONS-->
+          <article
+            class="col-span-2 lg:col-span-1 bg-stone-400 text-slate rounded-xl shadow-md border-3 border-green4 p-3"
+          >
+            <h3
+              class="flex items-center gap-2 text-xl font-bold text-green mb-4"
+            >
+              <span
+                class="bg-red text-stone rounded-full w-8 h-8 flex items-center justify-center shrink-0"
+                >4</span
+              >
+              Add ons
+            </h3>
+            <ul class="text-center space-y-2 mb-2">
+              <li>Sweet Cream</li>
+              <li>Vanilla Cream</li>
+              <li>Cold Foam</li>
+              <li>Whipped Cream</li>
+              <li>Fresh Lime</li>
+              <li>Fruit Garnish</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!--21+ Drinks Section-->
+      <section id="adult" class="mx-auto py-10 bg-slate">
+        <h2
+          class="text-green2 text-3xl lg:text-4xl font-bold mt-5 mb-2 px-5 text-center"
+        >
+          The Tipsy Cue
+        </h2>
+        <p class="text-stone mb-3 px-7 text-center">
+          Same dreamy flavors, a little extra spirit.
+        </p>
+
+        <!--Challenge A-->
+        <div
+          id="product-grid"
+          class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-5 px-5"
+        ></div>
+
+        <!--21+ Add-ins-->
+        <article
+          class="max-w-3xl mx-5 md:mx-auto mt-8 bg-stone-400 text-slate rounded-xl shadow-md border-3 border-green4 p-6"
+        >
+          <h3 class="text-3xl font-bold text-green text-center mb-2">
+            A Little Extra Spirit
+          </h3>
+          <p class="text-center text-stone-300 mb-6">
+            Give your favorite handcrafted soda a grown-up twist.
+          </p>
+
+          <ul class="divide-y divide-green4">
+            <li class="flex justify-between items-center py-3">
+              <span>Vodka</span>
+              <span class="text-red font-bold">+$3.00</span>
+            </li>
+            <li class="flex justify-between items-center py-3">
+              <span>White Rum</span>
+              <span class="text-red font-bold">+$3.00</span>
+            </li>
+            <li class="flex justify-between items-center py-3">
+              <span>Coconut Rum</span>
+              <span class="text-red font-bold">+$3.50</span>
+            </li>
+            <li class="flex justify-between items-center py-3">
+              <span>Vanilla Vodka</span>
+              <span class="text-red font-bold">+$3.50</span>
+            </li>
+            <li class="flex justify-between items-center py-3">
+              <span>Tequila</span>
+              <span class="text-red font-bold">+$4.00</span>
+            </li>
+            <li class="flex justify-between items-center py-3">
+              <span>Bourbon</span>
+              <span class="text-red font-bold">+$4.00</span>
+            </li>
+          </ul>
+
+          <p class="text-sm text-stone-400 text-center mt-6">
+            Must be 21 or older. Valid ID required. Please drink responsibly.
+          </p>
+        </article>
+      </section>
+
+      <!--Amenities Section-->
+      <section id="games" class="mx-auto py-10">
+        <h2 class="text-green2 text-3xl lg:text-4xl font-bold text-center mb-2">
+          More Than Just Drinks
+        </h2>
+        <p class="text-stone text-center mb-6 px-5">
+          Come for the drinks, stay for the experience.
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 px-5">
+          <!--Billiards-->
+          <article
+            class="bg-stone-300 text-slate rounded-xl shadow-md border-3 border-green4 p-6 text-center"
+          >
+            <p class="text-5xl mb-3">🎱</p>
+            <h3 class="text-green text-2xl font-bold mb-3">Billiards</h3>
+            <p>
+              Rack 'em up and enjoy a little friendly competition with friends.
+            </p>
+          </article>
+
+          <!--Pool Tournaments-->
+          <article
+            class="bg-stone-300 text-slate rounded-xl shadow-md border-3 border-green4 p-6 text-center"
+          >
+            <p class="text-5xl mb-3">🏆</p>
+            <h3 class="text-green text-2xl font-bold mb-3">Pool Tournaments</h3>
+            <p>Put your skills to the test and compete for bragging rights.</p>
+          </article>
+
+          <!--Darts-->
+          <article
+            class="bg-stone-300 text-slate rounded-xl shadow-md border-3 border-green4 p-6 text-center"
+          >
+            <p class="text-5xl mb-3">🎯</p>
+            <h3 class="text-green text-2xl font-bold mb-3">Darts</h3>
+            <p>Take aim, hit the bullseye, and challenge your friends.</p>
+          </article>
+
+          <!--Live Sports-->
+          <article
+            class="bg-stone-300 text-slate rounded-xl shadow-md border-3 border-green4 p-6 text-center"
+          >
+            <p class="text-5xl mb-3">📺</p>
+            <h3 class="text-green text-2xl font-bold mb-3">Live Sports</h3>
+            <p>
+              Catch your favorite teams while sipping on your favorite drinks.
+            </p>
+          </article>
+
+          <!--Jukebox-->
+          <article
+            class="bg-stone-300 text-slate rounded-xl shadow-md border-3 border-green4 p-6 text-center"
+          >
+            <p class="text-5xl mb-3">🎵</p>
+            <h3 class="text-green text-2xl font-bold mb-3">Jukebox</h3>
+            <p>
+              Set the mood and keep the good vibes going with your favorite
+              tunes.
+            </p>
+          </article>
+
+          <!--Outdoor Patio-->
+          <article
+            class="bg-stone-300 text-slate rounded-xl shadow-md border-3 border-green4 p-6 text-center"
+          >
+            <p class="text-5xl mb-3">🌿</p>
+            <h3 class="text-green text-2xl font-bold mb-3">Outdoor Patio</h3>
+            <p>
+              Take your drinks outside, enjoy the fresh air, and unwind with
+              friends.
+            </p>
+          </article>
+
+          <!--Live Music-->
+          <article
+            class="bg-stone-300 text-slate rounded-xl shadow-md border-3 border-green4 p-6 text-center"
+          >
+            <p class="text-5xl mb-3">🎤</p>
+            <h3 class="text-green text-2xl font-bold mb-3">Live Music</h3>
+            <p>
+              Enjoy live entertainment, great drinks, and unforgettable nights.
+            </p>
+          </article>
+
+          <!--Board and Card Games-->
+          <article
+            class="bg-stone-300 text-slate rounded-xl shadow-md border-3 border-green4 p-6 text-center"
+          >
+            <p class="text-5xl mb-3">🎲</p>
+            <h3 class="text-green text-2xl font-bold mb-3">
+              Board &amp; Card Games
+            </h3>
+            <p>
+              Unplug, gather around the table, and enjoy your favorite classic
+              games.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!--Hours & Location-->
+      <section id="hoursLocation" class="bg-slate py-15 px-10">
+        <div
+          class="mx-5 md:mx-auto grid grid-cols-1 md:grid-cols-2 gap-5 text-center"
+        >
+          <!--Hours-->
+          <article
+            id="hours"
+            class="bg-stone-300 text-slate p-8 rounded-xl shadow-lg border-3 border-green4"
+          >
+            <h2 class="text-3xl font-bold text-green mb-6">Shop Hours</h2>
+            <ul class="text-lg space-y-4">
+              <li>Monday-Tuesday: <br /><strong>Closed</strong></li>
+              <li>Wednesday-Thursday: <br /><strong>11 AM - 11 PM</strong></li>
+              <li>Friday-Sunday: <br /><strong>11 AM - 2 AM</strong></li>
+            </ul>
+          </article>
+
+          <!--Location-->
+          <article
+            id="location"
+            class="bg-stone-300 text-slate p-8 rounded-xl shadow-lg border-3 border-green4"
+          >
+            <h2 class="text-3xl font-bold text-green mb-6">Come Visit</h2>
+            <p class="text-lg mb-6">
+              <strong>DREAMY DRINKS</strong><br />
+              <br /><a
+                href="https://www.google.com/maps/place/123+E+Bridge+St,+Breaux+Bridge,+LA+70517/@30.2743517,-91.9015654,17z/data=!3m1!4b1!4m6!3m5!1s0x8624868f97f776ad:0x3ca01125e15c863e!8m2!3d30.2743517!4d-91.8989958!16s%2Fg%2F11c23cbcjw?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D"
+                class="text-red hover:underline"
+                >123 E Bridge Street<br />Breaux Bridge, LA<br />70517</a
+              >
+            </p>
+            <br />
+            <p class="text-lg">
+              <strong>Phone:</strong>
+              <a href="tel:3375558520" class="text-red hover:underline"
+                >337-555-8520</a
+              >
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!--AI Chat-->
+      <section id="chat" class="py-16 px-5 bg-slate-900">
+        <h2 class="text-green2 text-3xl lg:text-4xl font-bold text-center mb-2">
+          Need a little help?
+        </h2>
+        <p class="text-center text-stone mb-6">Find your next favorite sip.</p>
+
+        <div
+          class="max-w-3xl mx-auto bg-stone-300 text-slate rounded-2xl border-3 border-green4"
+        >
+          <div class="bg-green text-stone px-6 py-4 rounded-t-xl">
+            <h3 class="text-xl font-bold text-green2">
+              Dreamy Drinks Concierge
+            </h3>
+            <p class="text-sm text-stone">
+              Ask about our drinks, flavors, hours, and amenities.
+            </p>
+          </div>
+
+          <div class="p-6 scroll-auto">
+            <div
+              id="messages"
+              class="min-h-40 max-h-96 overflow-y-auto mb-4 space-y-3"
+            ></div>
+
+            <div id="status" class="text-sm text-stone-600 mb-3"></div>
+
+            <div class="flex flex-col sm:flex-row gap-3">
+              <label for="question" class="sr-only">Ask a question</label>
+              <input
+                type="text"
+                id="question"
+                placeholder="How much is the Midnight Dream?"
+                class="flex-1 min-w-0 bg-stone text-slate rounded-lg border border-green4 px-4 py-3 text-sm"
+              />
+
+              <button
+                id="ask-btn"
+                class="bg-red text-stone rounded-lg hover:bg-red-900 px-6 py-3"
+              >
+                Ask Us
+              </button>
             </div>
+
+            <!--Challenge H-->
+            <p class="text-green font-semi-bold mt-4 mb-4">Try asking:</p>
+            <div class="flex flex-wrap gap-3">
+              <button
+                id="hours-quick"
+                class="bg-red text-stone rounded-lg hover:bg-red-900 p-3">
+                What are your hours?</button>
+
+              <button
+                id="sprite-quick"
+                class="bg-red text-stone rounded-lg hover:bg-red-900 px-6 py-3">
+                Sprite based drinks?</button>
+
+              <button
+                id="byo-quick"
+                class="bg-red text-stone rounded-lg hover:bg-red-900 px-6 py-3">
+                How to make a custom drink?</button>
+
+              <button
+                id="alcohol-quick"
+                class="bg-red text-stone rounded-lg hover:bg-red-900 px-6 py-3">
+                What drinks have alcohol?</button>
             </div>
-        </section>
-
-        <!--Drinks Section-->
-        <section id="products" class="mx-auto py-10 bg-slate">
-            <h2 class="text-green2 text-3xl lg:text-4xl font-bold mt-5 mb-2 px-5 text-center">Handcrafted Drinks</h2>
-            <p class="text-stone mb-3 px-7 text-center">Uniquely Crafted</p>
-
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 px-5">
-
-                <!--Card 1-->
-                <article class="bg-stone-300 text-slate rounded-xl shadow-md border-green4 border-3 p-1 text-center flex flex-col">
-                    <img src="Photos/MidnightDream.jpg" 
-                    alt="Midnight Dream Drink" 
-                    class="w-full h-70 rounded-lg object-cover"/>
-
-                    <h3 class="font-bold text-lg text-green mt-3">Midnight Dream</h3>
-                    <p class="text-sm text-stone-800 mt-2">Dr Pepper, blackberry syrup, vanilla and sweet cream.</p>
-                    <p class="text-sm text-stone-700 mt-2">A rich, smooth drink with a dark berry twist.</p>
-                    <p class="text-lg font-bold text-red mt-auto pt-3">$5.50</p>
-                </article>
-
-                <!--Card 2-->
-                <article class="bg-stone-300 text-slate rounded-xl shadow-md  border-green4 border-3 p-1 text-center flex flex-col">
-                    <img src="Photos/RubyCrush.jpg" 
-                    alt="Ruby Crush Drink" 
-                    class="w-full h-70 rounded-lg object-cover"/>
-
-                    <h3 class="font-bold text-lg text-green mt-3">Ruby Crush</h3>
-                    <p class="text-sm text-stone-800 mt-2">Sprite, cherry syrup, raspberry and fresh lime.</p>
-                    <p class="text-sm text-stone-700 mt-2">Sweet, bold and slightly tart.</p>
-                    <p class="text-lg font-bold text-red mt-auto pt-3">$5.50</p>
-                </article>
-
-                <!--Card 3-->
-                <article class="bg-stone-300 text-slate rounded-xl shadow-md border-green4 border-3 p-1 text-center flex flex-col">
-                    <img src="Photos/BlueVelvet.jpg" 
-                    alt="Blue Velvet Drink" 
-                    class="w-full h-70 rounded-lg object-cover"/>
-
-                    <h3 class="font-bold text-lg text-green mt-3">Blue Velvet</h3>
-                    <p class="text-sm text-stone-800 mt-2">Sprite, blue raspberry syrup, coconut and vanilla.</p>
-                    <p class="text-sm text-stone-700 mt-2">A refreshing escape with a tropical finish.</p>
-                    <p class="text-lg font-bold text-red mt-auto pt-3">$5.50</p>
-                </article>
-
-                <!--Card 4-->
-                <article class="bg-stone-300 text-slate rounded-xl shadow-md border-green4 border-3 p-1 text-center flex flex-col">
-                    <img src="Photos/EmeraldEight.jpg" 
-                    alt="Emerald Eight Drink" 
-                    class="w-full h-70 rounded-lg object-cover"/>
-
-                    <h3 class="font-bold text-lg text-green mt-3">Emerald Eight</h3>
-                    <p class="text-sm text-stone-800 mt-2">Mountain Dew, green apple syrup, pineapple and fresh lime.</p>
-                    <p class="text-sm text-stone-700 mt-2">A vibrant, tropical drink inspired by the pool lounge.</p>
-                    <p class="text-lg font-bold text-red mt-auto pt-3">$5.75</p>
-                </article>
-
-                <!--Card 5-->
-                <article class="bg-stone-300 text-slate rounded-xl shadow-md border-green4 border-3 p-1 text-center flex flex-col">
-                    <img src="Photos/TheGoldenBreak.jpg" 
-                    alt="The Golden Break Drink" 
-                    class="w-full h-70 rounded-lg object-cover"/>
-
-                    <h3 class="font-bold text-lg text-green mt-3">The Golden Break</h3>
-                    <p class="text-sm text-stone-800 mt-2">Lemonade, mango, pineapple and coconut syrup.</p>
-                    <p class="text-sm text-stone-700 mt-2">A refreshing tropical blend with a sweet citrus finish.</p>
-                    <p class="text-lg font-bold text-red mt-auto pt-3">$5.75</p>
-                </article>
-
-                <!--Card 6-->
-                <article class="bg-stone-300 text-slate rounded-xl shadow-md border-green4 border-3 p-1 text-center flex flex-col">
-                    <img src="Photos/GoldenHour.jpg" 
-                    alt="Golden Hour Drink" 
-                    class="w-full h-70 rounded-lg object-cover"/>
-
-                    <h3 class="font-bold text-lg text-green mt-3">Golden Hour</h3>
-                    <p class="text-sm text-stone-800 mt-2">Fanta Orange, peach syrup, vanilla and sweet cream.</p>
-                    <p class="text-sm text-stone-700 mt-2">A silky, fruity creamsicle-inspired soda.</p>
-                    <p class="text-lg font-bold text-red mt-auto pt-3">$6.00</p>
-                </article>
-
-                <!--Card 7-->
-                <article class="bg-stone-300 text-slate rounded-xl shadow-md border-green4 border-3 p-1 text-center flex flex-col">
-                    <img src="Photos/TheVelvetCue.jpg" 
-                    alt="The Velvet Cue Drink" 
-                    class="w-full h-70 rounded-lg object-cover"/>
-
-                    <h3 class="font-bold text-lg text-green mt-3">The Velvet Cue</h3>
-                    <p class="text-sm text-stone-800 mt-2">Coca-Cola, cherry syrup, French vanilla and sweet cream.</p>
-                    <p class="text-sm text-stone-700 mt-2">A rich, creamy twist on a classic cherry cola.</p>
-                    <p class="text-lg font-bold text-red mt-auto pt-3">$6.00</p>
-                </article>
-
-                <!--Card 8-->
-                <article class="bg-stone-300 text-slate rounded-xl shadow-md border-green4 border-3 p-1 text-center flex flex-col">
-                    <img src="Photos/TheEightBall.jpg" 
-                    alt="The Eight Ball Drink" 
-                    class="w-full h-70 rounded-lg object-cover"/>
-
-                    <h3 class="font-bold text-lg text-green mt-3">The Eight Ball</h3>
-                    <p class="text-sm text-stone-800 mt-2">Root beer, caramel syrup, vanilla cream and whipped cream.</p>
-                    <p class="text-sm text-stone-700 mt-2">A decadent dessert-style soda inspired by billiards.</p>
-                    <p class="text-lg font-bold text-red mt-auto pt-3">$6.50</p>
-                </article>
-
-            </div>
-        </section>
-
-        <!--Flavors-->
-        <section id="flavors" class="mx-auto py-10">
-            <h2 class="text-green2 text-3xl lg:text-4xl font-bold mt-2 mb-2 px-5 text-center">Make it your own.</h2>
-            <p class="text-stone lg:text-lg px-7 mb-6 text-center">Fully customizable, add-ins and extras!</p>
-            
-            <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 px-5">
-
-                <!--SODA BASE-->
-                <article class="col-span-2 lg:col-span-1 bg-stone-400 text-slate rounded-xl shadow-md border-3 border-green4 p-3">
-                    <h3 class="flex items-center gap-2 text-xl font-bold text-green mb-4">
-                        <span class="bg-red text-stone rounded-full w-8 h-8 flex items-center justify-center shrink-0">1</span>
-                        Choose your soda base</h3>
-                    <ul class="text-center space-y-2 mb-2">
-                        <li>Coca-Cola</li>
-                        <li>Diet Coke</li>
-                        <li>Dr Pepper</li>
-                        <li>Sprite</li>
-                        <li>Root Beer</li>
-                        <li>Fanta Orange</li>
-                        <li>Mountain Dew</li>
-                        <li>Pepsi</li>
-                        <li>Lemonade</li>
-                    </ul>
-                </article>
-
-                <!--Flavor Heading-->
-                <h3 class="col-span-2 py-2 font-bold text-xl text-green2 text-center lg:hidden">Flavor add-ins</h3>
-
-                <!--FRUIT FLAVORS-->
-                <article class="col-span-1 bg-stone-400 text-slate rounded-xl shadow-md border-3 border-green4 p-3">
-                    <h3 class="flex items-center gap-2 text-xl font-bold text-green mb-4">
-                        <span class="bg-red text-stone rounded-full w-8 h-8 flex items-center justify-center shrink-0">2</span>
-                        Fruit flavors</h3>
-                        <ul class="text-center space-y-2 mb-2">
-                            <li>Strawberry</li>
-                            <li>Cherry</li>
-                            <li>Raspberry</li>
-                            <li>Blue Raspberry</li>
-                            <li>Peach</li>
-                            <li>Mango</li>
-                            <li>Watermelon</li>
-                            <li>Pineapple</li>
-                            <li>Blackberry</li>
-                            <li>Coconut</li>
-                        </ul>
-                </article>
-
-                <!--CLASSIC FLAVORS-->
-                <article class="col-span-1 bg-stone-400 text-slate rounded-xl shadow-md border-3 border-green4 p-3">
-                    <h3 class="flex items-center gap-2 text-xl font-bold text-green mb-4">
-                        <span class="bg-red text-stone rounded-full w-8 h-8 flex items-center justify-center shrink-0">3</span>
-                            Classic flavors</h3>
-                        <ul class="text-center space-y-2 mb-2">
-                            <li>Vanilla</li>
-                            <li>French Vanilla</li>
-                            <li>Caramel</li>
-                            <li>Hazelnut</li>
-                            <li>Lime</li>
-                            <li>Lemon</li>
-                            <li>Green Apple</li>
-                            <li>Passion Fruit</li>
-                        </ul>
-                    </article>
-
-                <!--Extras Heading-->
-                <h3 class="col-span-2 py-2 font-bold text-xl text-green2 text-center lg:hidden">Make it extra special</h3>
-                
-                <!--ADD-ONS-->
-                <article class="col-span-2 lg:col-span-1 bg-stone-400 text-slate rounded-xl shadow-md border-3 border-green4 p-3">
-                    <h3 class="flex items-center gap-2 text-xl font-bold text-green mb-4">
-                        <span class="bg-red text-stone rounded-full w-8 h-8 flex items-center justify-center shrink-0">4</span>
-                        Add ons</h3>
-                    <ul class="text-center space-y-2 mb-2">
-                        <li>Sweet Cream</li>
-                        <li>Vanilla Cream</li>
-                        <li>Cold Foam</li>
-                        <li>Whipped Cream</li>
-                        <li>Fresh Lime</li>
-                        <li>Fruit Garnish</li>                        
-                    </ul>
-                </article>
-
-            </div>
-        </section>
-
-        <!--21+ Drinks Section-->
-        <section id="adult" class="mx-auto py-10 bg-slate">
-            <h2 class="text-green2 text-3xl lg:text-4xl font-bold mt-5 mb-2 px-5 text-center">The Tipsy Cue</h2>
-            <p class="text-stone mb-3 px-7 text-center">Same dreamy flavors, a little extra spirit.</p>
-
-            <!--Challenge A-->
-            <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-5 px-5">
-            </div>
-
-                <!--21+ Add-ins-->
-                <article class="max-w-3xl mx-5 md:mx-auto mt-8 bg-stone-400 text-slate rounded-xl shadow-md border-3 border-green4 p-6">
-
-                    <h3 class="text-3xl font-bold text-green text-center mb-2">A Little Extra Spirit</h3>
-                    <p class="text-center text-stone-300 mb-6">Give your favorite handcrafted soda a grown-up twist.</p>
-
-                        <ul class="divide-y divide-green4">
-                            <li class="flex justify-between items-center py-3">
-                                <span>Vodka</span>
-                                    <span class="text-red font-bold">+$3.00</span></li>
-                            <li class="flex justify-between items-center py-3">
-                                <span>White Rum</span>
-                                    <span class="text-red font-bold">+$3.00</span></li>  
-                            <li class="flex justify-between items-center py-3">
-                                <span>Coconut Rum</span>
-                                    <span class="text-red font-bold">+$3.50</span></li>
-                            <li class="flex justify-between items-center py-3">
-                                <span>Vanilla Vodka</span>
-                                    <span class="text-red font-bold">+$3.50</span></li>
-                            <li class="flex justify-between items-center py-3">
-                                <span>Tequila</span>
-                                    <span class="text-red font-bold">+$4.00</span></li>
-                            <li class="flex justify-between items-center py-3">
-                                <span>Bourbon</span>
-                                    <span class="text-red font-bold">+$4.00</span></li>
-                        </ul>
-
-                    <p class="text-sm text-stone-400 text-center mt-6">Must be 21 or older. Valid ID required. Please drink responsibly.</p>
-                </article>
-            
-        </section>
-
-        <!--Amenities Section-->
-        <section id="games" class="mx-auto py-10">
-            <h2 class="text-green2 text-3xl lg:text-4xl font-bold text-center mb-2">More Than Just Drinks</h2>
-            <p class="text-stone text-center mb-6 px-5">Come for the drinks, stay for the experience.</p>
-
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 px-5">
-
-                <!--Billiards-->
-                <article class="bg-stone-300 text-slate rounded-xl shadow-md border-3 border-green4 p-6 text-center">
-                    <p class="text-5xl mb-3">🎱</p>
-                    <h3 class="text-green text-2xl font-bold mb-3">Billiards</h3>
-                    <p>Rack 'em up and enjoy a little friendly competition with friends.</p>
-                </article>
-
-                <!--Pool Tournaments-->
-                <article class="bg-stone-300 text-slate rounded-xl shadow-md border-3 border-green4 p-6 text-center">
-                    <p class="text-5xl mb-3">🏆</p>
-                    <h3 class="text-green text-2xl font-bold mb-3">Pool Tournaments</h3>
-                    <p>Put your skills to the test and compete for bragging rights.</p>
-                </article>
-
-                <!--Darts-->
-                <article class="bg-stone-300 text-slate rounded-xl shadow-md border-3 border-green4 p-6 text-center">
-                    <p class="text-5xl mb-3">🎯</p>
-                    <h3 class="text-green text-2xl font-bold mb-3">Darts</h3>
-                    <p>Take aim, hit the bullseye, and challenge your friends.</p>
-                </article>
-
-                <!--Live Sports-->
-                <article class="bg-stone-300 text-slate rounded-xl shadow-md border-3 border-green4 p-6 text-center">
-                    <p class="text-5xl mb-3">📺</p>
-                    <h3 class="text-green text-2xl font-bold mb-3">Live Sports</h3>
-                    <p>Catch your favorite teams while sipping on your favorite drinks.</p>
-                </article>
-
-                <!--Jukebox-->
-                <article class="bg-stone-300 text-slate rounded-xl shadow-md border-3 border-green4 p-6 text-center">
-                    <p class="text-5xl mb-3">🎵</p>
-                    <h3 class="text-green text-2xl font-bold mb-3">Jukebox</h3>
-                    <p>Set the mood and keep the good vibes going with your favorite tunes.</p>
-                </article>
-
-                <!--Outdoor Patio-->
-                <article class="bg-stone-300 text-slate rounded-xl shadow-md border-3 border-green4 p-6 text-center">
-                    <p class="text-5xl mb-3">🌿</p>
-                    <h3 class="text-green text-2xl font-bold mb-3">Outdoor Patio</h3>
-                    <p>Take your drinks outside, enjoy the fresh air, and unwind with friends.</p>
-                </article>
-
-                <!--Live Music-->
-                <article class="bg-stone-300 text-slate rounded-xl shadow-md border-3 border-green4 p-6 text-center">
-                    <p class="text-5xl mb-3">🎤</p>
-                    <h3 class="text-green text-2xl font-bold mb-3">Live Music</h3>
-                    <p>Enjoy live entertainment, great drinks, and unforgettable nights.</p>
-                </article>
-
-                <!--Board and Card Games-->
-                <article class="bg-stone-300 text-slate rounded-xl shadow-md border-3 border-green4 p-6 text-center">
-                    <p class="text-5xl mb-3">🎲</p>
-                    <h3 class="text-green text-2xl font-bold mb-3">Board &amp; Card Games</h3>
-                    <p>Unplug, gather around the table, and enjoy your favorite classic games.</p>
-                </article>
-
-            </div>
-        </section>
-
-        <!--Hours & Location-->
-        <section id="hoursLocation" class="bg-slate py-15 px-10">
-            <div class="mx-5 md:mx-auto grid grid-cols-1 md:grid-cols-2 gap-5 text-center">
-
-                <!--Hours-->
-                <article id="hours" class="bg-stone-300 text-slate p-8 rounded-xl shadow-lg border-3 border-green4">
-                    <h2 class="text-3xl font-bold text-green mb-6">Shop Hours</h2>
-                    <ul class="text-lg space-y-4">
-                        <li>Monday-Tuesday:
-                            <br><strong>Closed</strong></li>
-                        <li>Wednesday-Thursday:
-                            <br><strong>11 AM - 11 PM</strong></li>
-                        <li>Friday-Sunday:
-                            <br><strong>11 AM - 2 AM</strong></li>
-                    </ul>
-                </article>
-
-                <!--Location-->
-                <article id="location" class="bg-stone-300 text-slate p-8 rounded-xl shadow-lg border-3 border-green4">
-                    <h2 class="text-3xl font-bold text-green mb-6">Come Visit</h2>
-                    <p class="text-lg mb-6"><strong>DREAMY DRINKS</strong><br>   
-                        <br><a href="https://www.google.com/maps/place/123+E+Bridge+St,+Breaux+Bridge,+LA+70517/@30.2743517,-91.9015654,17z/data=!3m1!4b1!4m6!3m5!1s0x8624868f97f776ad:0x3ca01125e15c863e!8m2!3d30.2743517!4d-91.8989958!16s%2Fg%2F11c23cbcjw?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D"
-                        class="text-red hover:underline">123 E Bridge Street<br>Breaux Bridge, LA<br>70517</a></p><br>
-                    <p class="text-lg"><strong>Phone:</strong>
-                        <a href="tel:3375558520" 
-                        class="text-red hover:underline">337-555-8520</a></p>
-                </article>
-
-            </div>
-        </section>
-
-        <!--AI Chat-->
-        <section id="chat" class="py-16 px-5 bg-slate-900">
-            <h2 class="text-green2 text-3xl lg:text-4xl font-bold text-center mb-2">Need a little help?</h2>
-            <p class="text-center text-stone mb-6">Find your next favorite sip.</p>
-
-                <div class="max-w-3xl mx-auto bg-stone-300 text-slate rounded-2xl border-3 border-green4">
-                    <div class="bg-green text-stone px-6 py-4 rounded-t-xl">
-                        <h3 class="text-xl font-bold text-green2">Dreamy Drinks Concierge</h3>
-                        <p class="text-sm text-stone">Ask about our drinks, flavors, hours, and amenities.</p>
-                    </div>
-
-                    <div class="p-6 scroll-auto">
-                        <div id="messages" class="min-h-40 max-h-96 overflow-y-auto mb-4 space-y-3"></div>
-
-                        <div id="status" class="text-sm text-stone-600 mb-3"></div>
-
-                        <div class="flex flex-col sm:flex-row gap-3">
-                            <label for="question" class="sr-only">Ask a question</label>
-                            <input type="text"
-                                id="question"
-                                placeholder="How much is the Midnight Dream?"
-                                class="flex-1 min-w-0 bg-stone text-slate rounded-lg border border-green4 px-4 py-3 text-sm"/>
-
-                            <button id="ask-btn" 
-                            class="bg-red text-stone rounded-lg hover:bg-red-900 px-6 py-3">
-                            Ask Us</button>
-                        </div>
-
-                        <!--Challenge H-->
-                        <p class="text-green font-semi-bold mt-4 mb-4">Try asking:</p>
-                        <div class="flex flex-wrap gap-3">
-
-                            <button id="hours-quick" 
-                            class="bg-red text-stone rounded-lg hover:bg-red-900 px-6 py-3">
-                            What are your hours?</button>
-
-                            <button id="sprite-quick" 
-                            class="bg-red text-stone rounded-lg hover:bg-red-900 px-6 py-3">
-                            Sprite based drinks?</button>
-
-                            <button id="byo-quick" 
-                            class="bg-red text-stone rounded-lg hover:bg-red-900 px-6 py-3">
-                            How to make a custom drink?</button>
-                            
-                            <button id="alcohol-quick" 
-                            class="bg-red text-stone rounded-lg hover:bg-red-900 px-6 py-3">
-                            What drinks have alcohol?</button>
-                            
-                        </div>
-                        
-                    </div>
-                </div>
-        </section>
-
+          </div>
+        </div>
+      </section>
     </main>
 
     <!--Footer-->
     <footer class="bg-green text-stone text-center py-4 text-sm rounded-t-2xl">
-        <p>Dreamy Drinks - Crafted by Talli - Level 2 Capstone Demo</p>
+      <p>Dreamy Drinks - Crafted by Talli - Level 2 Capstone Demo</p>
     </footer>
 
     <script src="script.js"></script>
-</body>
+  </body>
 </html>
