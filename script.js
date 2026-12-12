@@ -150,8 +150,8 @@ askBtn.addEventListener("click", askUs);
         },
         {
             image: "Photos/BlueMoon.jpg",
-            name: "The Blue Moon",
-            flavors: "Coconut rum, blue raspberry, Sprite and pineapple",
+            name: "Blue Moon",
+            flavors: "Coconut rum, blue raspberry, Sprite and pineapple.",
             description: "Bold, bubbly and perfectly tart.",
             price: "$8.50",
         },
@@ -201,7 +201,7 @@ function showProducts(list) {
             "w-full h-70 rounded-lg object-cover";
 
         const name = document.createElement("h3");
-        name.textContent = product.size;
+        name.textContent = product.name;
         name.className = 
         "font-bold text-lg text-green mt-3";
 
@@ -246,7 +246,7 @@ hoursQuick.addEventListener("click", function(){
 
 spriteQuick.addEventListener("click", function(){
     questionBox.value = "Sprite based drinks?";
-    askUs;
+    askUs();
 });
 
 byoQuick.addEventListener("click", function(){
